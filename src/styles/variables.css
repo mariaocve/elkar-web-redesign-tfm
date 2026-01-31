@@ -1,0 +1,74 @@
+:root {
+    /* =====================
+       BRAND COLORS
+    ===================== */
+    --color-primary: #570E67;   /* Morado Elkar */
+    --color-secondary: #EBAF1B; /* Naranja Elkar */
+
+    /* =====================
+       NEUTRALS
+    ===================== */
+    --neutral-dark: #333333;
+    --neutral-medium: #777777;
+    --neutral-light: #E5E5E5;
+
+    /* =====================
+       BACKGROUNDS
+    ===================== */
+    --bg-light: #F7F7F9;
+    --bg-white: #FFFFFF;
+
+    /* =====================
+       FEEDBACK
+    ===================== */
+    --success: #1BAA5C;
+    --error: #CC3333;
+    --info: #3A7BFF;
+
+    /* =====================
+       SPACING TOKENS
+    ===================== */
+    --space-xs: 4px;
+    --space-s: 8px;
+    --space-m: 16px;
+    --space-l: 24px;
+    --space-xl: 32px;
+    --space-xxl: 48px;
+
+    /* =====================
+       LAYOUT
+    ===================== */
+    --container-max: 1200px;
+
+    /* =====================
+       TYPOGRAPHY
+    ===================== */
+    --font-base: 'Inter', system-ui, sans-serif;
+
+    --text-body: 16px;
+    --text-caption: 14px;
+
+    --h1: 40px;
+    --h2: 32px;
+    --h3: 24px;
+    --h4: 20px;
+
+    /* Mobile */
+    --h1-mobile: 32px;
+    --h2-mobile: 26px;
+
+    /* =====================
+       BUTTON TOKENS
+    ===================== */
+    --btn-primary-bg: var(--color-primary);
+    --btn-primary-hover: #6a1680;
+    --btn-primary-active: #4a0b58;
+    --btn-primary-disabled: #b18db9;
+
+    --btn-radius: 999px;
+    --btn-font-weight: 600;
+    --btn-padding-y: 10px;
+    --btn-padding-x: 16px;
+
+    --btn-focus-ring: rgba(87, 14, 103, 0.22);
+}
